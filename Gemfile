@@ -66,7 +66,7 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
-  gem 'archspec', '>= 1.0'
+  gem "archspec", ">= 1.0"
 end
 
 group :development do
